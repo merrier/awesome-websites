@@ -271,6 +271,7 @@
 | [photomosh](https://photomosh.com/) | 可以制作电视电脑屏幕坏了 / 你手机屏幕碎了的效果，它提供了27种故障特效，支持JPG / GIF / MP4三种格式的导出。 | `故障特效` |
 | [picdiet](https://www.picdiet.com/) | Picdiet是一款用JavaScript编写而成的图片压缩神器，所有压缩过程都在浏览器中进行，尺寸、数量、大小均无限制，完全免费，缺点是只能压缩jpg格式的图片 | `图片压缩`、`JPG` |
 | [Placeit](https://placeit.net/) | 提供了各种设计P图模板，每个演示用的模板上都附有标准尺寸，你也可以先在PS等软件处理好尺寸再上传，立即生成各种手拿iPhone、iMac，开着Macbook的图片，来演示你设计的静态图效果。 | `设计`、`图片` |
+| [Play Color by Number](https://playcolorbynumber.com) | 100% 浏览器端离线运行的数字填色工作室，支持像素与平滑共享弧矢量双引擎、66 套精选图库、本地照片转填色图及可打印 PDF 工作表，免登录零上传。 | `数字填色`、`矢量绘画`、`免上传` |
 | [ProcessOn](https://www.processon.com/) | 免费在线作图，同时支持实时协作 | `作图`、`协作` |
 | [Screen Sizes](http://screensiz.es/) | 展示了各种机型的尺寸、像素密度和像素比 | `机型`、`像素` |
 | [SM.MS](https://sm.ms/) | 支持多张照片上传，单文件限制 5M 以内。支持 UBB 代码，上传后点 BBCode 即可。 | `图片上传` |
