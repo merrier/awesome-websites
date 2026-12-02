@@ -199,6 +199,7 @@
 | [伪元素实现CSS icon](http://nicolasgallagher.com/pure-css-gui-icons/demo/) | 伪元素大师Nicolas Gallagher将伪元素发挥到了极致，实现了一些常见icon | `icon`、`伪元素` |
 | [帅到爆的设计](https://www.zhihu.com/question/25415121) | 知乎-有哪些一见到就感觉帅到爆的设计？ | `知乎`、`设计` |
 | [王境泽/偷车贼/为所欲为等字幕梗生成器](https://sorry.bluerain.io/) | 字幕梗Gif生成器，目前已开源 | `字幕梗`、`gif` |
+| [Ant Games](https://antgames.ai/) | 免费即玩浏览器游戏合集（无需下载和登录），含 3D 战舰建造自动战斗（Warship Workshop，Three.js/WebGL2）、物理造桥模拟（Bridge Stress Test）、铁链铁球竞技场（Scarecrow Smasher）和太空轨道肉鸽（Star Against the Dark）。 | `游戏`、`WebGL`、`Three.js` |
 
 ## 图标库
 
