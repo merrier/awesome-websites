@@ -250,6 +250,7 @@
 | [favicon.cc](http://www.favicon.cc/) | 这是一个可以将用户的图片转换为ico图片的网站。将图片制作成ico图标并导出。 | `ico` |
 | [FIGMA](https://www.figma.com) | 一款界面设计协作神器，图形设计功能强大、支持多人在线编辑与多人实时评论，用于开会或者研讨非常方便，也可以随意保存历史版本，简直堪称设计界的Google Docs。支持导出jpg、png、svg等多种格式。 | `设计`、`协同` |
 | [FreeSSL.org](https://freessl.cn/) | 一个申请免费HTTPS证书的网站 | `免费证书`、`HTTPS` |
+|[FreeSoftis](https://freesoftis.com)|659个免费在线工具和计算器，无需注册，直接在浏览器中使用。|`工具`、`计算器`|
 | [html5在线画板](http://hotu.co/hua/) | 一个通过html5就可以进行绘画的在线画板 | `HTML5`、`在线画板` |
 | [LinkFox](https://linkfox.io/) | 免费的短链服务，可以将长链接转换为短链 | `短链` |
 | [https://www.studyjava.cn/douyin](https://www.studyjava.cn/douyin) | 支持抖音、快手、微视等视频无水印下载 | `无水印` |
