@@ -716,3 +716,4 @@
 | [渐变层生成器](https://codepen.io/pissang/full/geajpX) | 直接用鼠标拖拽就可以调整渐变层的各种参数，然后可以导出为svg格式。 | `渐变` |
 | [缓动函数速查表](https://easings.net/) | 形象地介绍了各种缓动函数，而且开源 | `缓动函数` |
 | [美图前端动画库](http://f2er.meitu.com/animastore/) | 美图的前端团队制作的动画库，收集了一些简单实用的动画，可以直接复制代码 | `动画` |
+| [iLoveDevTool](https://www.ilovedevtool.com/zh-CN) | 免费在线开发者工具箱：在线运行 Python、PHP、Java、C++、Go（支持交互式输入和多文件项目），还有 JSON 转 Excel/CSV/YAML、文本 diff、正则测试、时间戳转换等 40+ 个工具，无需注册。 | `工具集合`、`在线运行`、`JSON` |
