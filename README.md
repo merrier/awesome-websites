@@ -220,6 +220,8 @@
 | 站点名称              | 描述         |  标签             |
 |----------------------|------------|-------------------|
 | [TinyURL](https://tinyurl.com/) | 可以将网址转换成tinyurl.com域名的短链 | `短链`、`短网址` |
+| [CaptionMend](https://captionmend.com/) | 在线 SRT/VTT 字幕时间轴修复与格式转换工具 | `字幕`、`在线工具` |
+| [LabelBatcher](https://labelbatcher.com/) | 电商 4x6 热敏面单批量裁剪排版工具 | `电商`、`面单` |
 | [哇咔工具]](https://www.wakatool.com/maker) | 在线表情包制作器，功能强大，操作简单，素材丰富 | `表情制作` |
 | [Dunnnk]](http://dunnnk.com) | 生成一些在一些设备上产品展示图片，只要上传自己的图片就可以，目前支持iOS相关设备和安卓手机 | `产品展示`、`图片生成` |
 | [比特虫]](http://www.bitbug.net/) | 生成图标ico | `ico生成` |
