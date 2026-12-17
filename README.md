@@ -227,6 +227,7 @@
 | [Whimsical](https://whimsical.com/) | 在线画协作流程图、线框图、便签和思维导图 | `流程图`、`思维导图` |
 | [t.cn短网址生成器](http://qvni.cn/t.cn/) | 可以将网址转换成t.cn域名的短链 | `短链`、`短网址`、`t.cn` |
 | [cloudconvert](https://cloudconvert.com/mkv-to-mp4) | 在线转换视频文件至 MP4 格式，免费并且不需要注册 | `视频转换`、`MP4` |
+| [SpokesX 视频码率与体积计算器](https://www.spokesx.com/tools/video-bitrate-file-size-calculator) | 纯浏览器端零上传计算 MP4/WebM 视频码率、BPP 画质分档、H.264/H.265/VP9/AV1 体积与 FFmpeg faststart 参数，免费并且不需要注册 | `视频压缩`、`码率计算`、`MP4` |
 | [My Brand New Logo](https://mybrandnewlogo.com/logo-maker) | 在30秒内创建一个Logo，可用于各种用途 | `Logo` |
 | [小鸡词典](https://jikipedia.com/) | 查网络流行语，就上小鸡词典。小鸡词典专注于网络流行语的收录和解释，以最快的速度在全网捕捉当下的网络热词。以简单明了，清晰易懂的形式，向用户介绍网络流行语的含义、来历、传播过程和引申义。用户不仅能够通过小鸡词典了解网络用语，还能接触到小众黑话、新梗热梗、弹幕用语、方言俚语等不同的流行文化，以及网友们自主创造的旧词新解等。 | `流行语`、`梗` |
 | [10分钟邮箱](https://10minutemail.com/10MinuteMail/index.html?dswid=5142) | 访问网页即可获得一个临时邮箱，页面广告较多。 | `临时邮箱` |
