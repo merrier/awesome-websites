@@ -186,6 +186,7 @@
 | [One div](http://one-div.com/) | 这位站长制作了许多纯css图标，更不可思议的是，所有的图标只用到了一个标签！ | `CSS图标` |
 | [packwire](https://www.packwire.com/) | 这个网站的特效都很不错。。 | `特效` |
 | [pieces](http://species-in-pieces.com/) | 这是一个告诫人们物种灭绝的网站，通过碎片和动画的形式，非常生动 | `动画` |
+| [PlayFind](https://findasmallgametoplay.com/) | 免费即玩的小游戏精选站，挑一款就能在浏览器里直接玩，不用下载也不用注册，按摸鱼、治愈、解谜、仅鼠标、触屏等场景分类 | `游戏`、`小游戏`、`摸鱼` |
 | [Purecss Francine](http://diana-adrianne.com/purecss-francine/) | 纯CSS画的一幅油画，非常的逼真，只能用卧槽形容 | `CSS`、`油画` |
 | [Regexper](https://regexper.com) | 使用铁路图将正则表达式可视化 | `正则`、`可视化` |
 | [ro.me](http://www.ro.me/) | 通过webgl生成了一部电影，耐心的等待会有惊喜的 | `WebGL`、`电影` |
