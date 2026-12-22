@@ -199,6 +199,7 @@
 | [伪元素实现CSS icon](http://nicolasgallagher.com/pure-css-gui-icons/demo/) | 伪元素大师Nicolas Gallagher将伪元素发挥到了极致，实现了一些常见icon | `icon`、`伪元素` |
 | [帅到爆的设计](https://www.zhihu.com/question/25415121) | 知乎-有哪些一见到就感觉帅到爆的设计？ | `知乎`、`设计` |
 | [王境泽/偷车贼/为所欲为等字幕梗生成器](https://sorry.bluerain.io/) | 字幕梗Gif生成器，目前已开源 | `字幕梗`、`gif` |
+| [《精灵奇想物语》](https://koudaiclick.com/?from=merrier) | 在桌角画中画里瞄准投球，收集 752 种像素精灵。共鸣保留原伙伴，一主五副的星阵能限时离线巡游。免费删档内测，无广告、无内购，部分美术由 AI 辅助并经人工精修。 | `网页游戏`、`画中画`、`放置` |
 
 ## 图标库
 
