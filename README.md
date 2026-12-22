@@ -35,6 +35,7 @@
 | 站点名称              | 描述         |  标签             |
 |----------------------|------------|-------------------|
 | [VR网站仓库](http://www.vrfavs.com/) | 汇集了国外涉及到VR的大部分知名网站 | `VR`、`网站导航` |
+- [MakeAIVideo](https://makeaivideo.ai/) - All-in-one AI video generator combining multiple leading text-to-video and image-to-video models in one workspace.
 
 ## 个人站点
 
