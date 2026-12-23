@@ -236,6 +236,7 @@
 | [Concrete Estimator Hub](https://concreteestimatorhub.com/) | 免费混凝土估算工具，支持板、基础、袋装混凝土、ready-mix 对比、成本检查和报价审核 | `混凝土`、`在线工具`、`计算器` |
 | [AYNU音乐实验室](http://mu.aynu.top/) | 免费的在线音乐播放器。收录全网最新无损音乐，提供无损MP3音乐免费下载，免开VIP尽享全网音乐免费播放下载！ | `音乐` |
 | [AZW3在线转换](http://www.zamzar.com/convert/azw3-to-epub/) | 将azw3文件转换成其他格式文件 | `azw3`、`转换` |
+| [Bracketmade](https://bracketmade.com/) | 在线生成比赛对阵表，支持单败淘汰、双败淘汰、循环赛和瑞士制，可分享链接或打印。16 队以内免费且无需注册，更大规模需付费，界面为英文。 | `赛程`、`对阵表` |
 | [Brandmark](http://brandmark.io/) | 免费生成logo，可通过关键词限定范围 | `logo` |
 | [Cacoo](https://cacoo.com/) | 在线画图软件，可以创建和共享流程图、线框图、UML模型、网络图等。 | `流程图` |
 | [Canva](https://www.canva.com/) | 利用 Canva 的拖放功能和布局，可以设计、分享和打印名片、徽标、演示文稿及更多内容。 | `设计`、`分享` |
