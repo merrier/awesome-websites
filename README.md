@@ -220,6 +220,7 @@
 | 站点名称              | 描述         |  标签             |
 |----------------------|------------|-------------------|
 | [TinyURL](https://tinyurl.com/) | 可以将网址转换成tinyurl.com域名的短链 | `短链`、`短网址` |
+| [DeviceUtils](https://deviceutils.com/) | Free, zero-tracking, client-side browser suite with 24 hardware diagnostic tools (screen, mouse, keyboard, mic, webcam, speaker). | `硬件测试`、`在线工具` |
 | [哇咔工具]](https://www.wakatool.com/maker) | 在线表情包制作器，功能强大，操作简单，素材丰富 | `表情制作` |
 | [Dunnnk]](http://dunnnk.com) | 生成一些在一些设备上产品展示图片，只要上传自己的图片就可以，目前支持iOS相关设备和安卓手机 | `产品展示`、`图片生成` |
 | [比特虫]](http://www.bitbug.net/) | 生成图标ico | `ico生成` |
