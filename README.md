@@ -199,6 +199,7 @@
 | [伪元素实现CSS icon](http://nicolasgallagher.com/pure-css-gui-icons/demo/) | 伪元素大师Nicolas Gallagher将伪元素发挥到了极致，实现了一些常见icon | `icon`、`伪元素` |
 | [帅到爆的设计](https://www.zhihu.com/question/25415121) | 知乎-有哪些一见到就感觉帅到爆的设计？ | `知乎`、`设计` |
 | [王境泽/偷车贼/为所欲为等字幕梗生成器](https://sorry.bluerain.io/) | 字幕梗Gif生成器，目前已开源 | `字幕梗`、`gif` |
+| [旅行地球](https://esim.feivora.com/globe/?ref=merrier) | 选一批旅行照片，去过的城市在 3D 地球上亮起来，可导出竖版视频，照片不上传 | `3D`、`地图`、`旅行` |
 
 ## 图标库
 
